@@ -1,3 +1,10 @@
+<!-- cdaprod:branding:start -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo.svg#gh-light-mode-only" alt="Cdaprod/" width="80%">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo-dark.svg#gh-dark-mode-only" alt="Cdaprod/" width="80%">
+</p>
+<!-- cdaprod:branding:end -->
+
 # DaVinci Resolve 3D Caption Glider
 
 A beautiful 3D animated caption system for DaVinci Resolve that now ships as a standalone FastAPI service. It serves the glider UI, extracts audio with ffmpeg, transcribes locally with faster-whisper, and writes caption artifacts next to your project media.
